@@ -4,7 +4,7 @@
 /* 底部悬浮工具栏：与缩放条一致的悬浮卡片（无描边按钮 + 竖线分组 + 右侧强调色导出） */
 .topbar {
   position: absolute;
-  left: 32px;
+  left: var(--bar-left, 32px);
   bottom: 18px;
   z-index: 6;
   height: 40px;
@@ -193,7 +193,7 @@ body.guide-dragging .guide { background: var(--accent); }
 
 /* 右下角悬浮缩放条 */
 .zoombar {
-  position: absolute; right: 18px; bottom: 18px; z-index: 6;
+  position: absolute; right: var(--bar-right, 18px); bottom: 18px; z-index: 6;
   display: flex; align-items: center; gap: 4px;
   padding: 5px 7px;
   border-radius: 12px;

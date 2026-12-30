@@ -16,6 +16,33 @@
     HB.emit('view:change');
   };
 
+  /* 悬浮工具栏左缘、缩放条右缘对齐默认（适配视图）画布左右边线；缩放/平移时不跟着动 */
+  Z.alignBars = function () {
+    var stage = $('stage'), vp = HB.canvas.viewport();
+    if (!stage || !vp) return;
+    var bar = stage.querySelector('.topbar'), zb = stage.querySelector('.zoombar');
+    if (!bar || !zb) return;
+    var doc = HB.state.doc;
+    var vpW = vp.clientWidth, vpH = vp.clientHeight;
+    if (!vpW || !vpH) return;
+    // 按"适配视图"计算默认画布位置，与当前缩放/平移无关
+    var z = U.clamp(Math.min((vpW - 64) / doc.width, (vpH - 64) / doc.height), MIN, MAX);
+    var stageW = stage.clientWidth;
+    var boardLeft = vp.offsetLeft + (vpW - doc.width * z) / 2;
+    var boardRight = boardLeft + doc.width * z;
+    var M = 12, GAP = 8;
+    var barW = bar.offsetWidth, zbW = zb.offsetWidth;
+    var left = U.clamp(boardLeft, M, Math.max(M, stageW - barW - M));
+    var right = U.clamp(stageW - boardRight, M, Math.max(M, stageW - zbW - M));
+    if (left + barW + GAP > stageW - right - zbW) {
+      // 画布太窄：缩放条先退回舞台右下，仍冲突时工具栏也退回左侧
+      right = M;
+      if (left + barW + GAP > stageW - right - zbW) left = M;
+    }
+    stage.style.setProperty('--bar-left', U.round(left, 1) + 'px');
+    stage.style.setProperty('--bar-right', U.round(right, 1) + 'px');
+  };
+
   /* 以视口内 (ax, ay) 为锚点缩放 */
   Z.set = function (zoom, ax, ay) {
     var ui = HB.state.ui;
@@ -114,13 +141,18 @@
     var resizeTimer = null;
     function schedule() {
       clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(Z.onViewportResize, 60);
+      resizeTimer = setTimeout(function () { Z.onViewportResize(); Z.alignBars(); }, 60);
     }
     window.addEventListener('resize', schedule);
     if (typeof ResizeObserver === 'function') {
-      new ResizeObserver(schedule).observe(vp);
+      var ro = new ResizeObserver(schedule);
+      ro.observe(vp);
+      ro.observe($('stage'));
     } else {
       window.addEventListener('resize', schedule);
     }
+    // 画布尺寸变化（新建/属性改宽高）时重新对齐默认画布边线
+    HB.on('doc:change', Z.alignBars);
+    Z.alignBars();
   };
 })(window.HB);
