@@ -1,0 +1,2131 @@
+{
+  "width": 1440,
+  "height": 960,
+  "background": "linear-gradient(150deg, #fbfaf7 0%, #f4f6fa 55%, #f8f5ef 100%)",
+  "elements": [
+    {
+      "type": "group",
+      "name": "背景装饰",
+      "x": -180,
+      "y": -190,
+      "w": 1750,
+      "h": 1370,
+      "rotation": 0,
+      "opacity": 1,
+      "hidden": false,
+      "locked": false,
+      "style": {},
+      "id": "arch_g1",
+      "children": [
+        {
+          "type": "ellipse",
+          "name": "装饰光晕-右上",
+          "x": 1190,
+          "y": 0,
+          "w": 560,
+          "h": 560,
+          "style": {
+            "background": "radial-gradient(circle, rgba(240,138,75,0.20) 0%, rgba(240,138,75,0) 70%)"
+          },
+          "id": "arch_1"
+        },
+        {
+          "type": "ellipse",
+          "name": "装饰光晕-左下",
+          "x": 0,
+          "y": 810,
+          "w": 560,
+          "h": 560,
+          "style": {
+            "background": "radial-gradient(circle, rgba(91,141,239,0.16) 0%, rgba(91,141,239,0) 70%)"
+          },
+          "id": "arch_2"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "页头",
+      "x": 64,
+      "y": 42,
+      "w": 1316,
+      "h": 118,
+      "rotation": 0,
+      "opacity": 1,
+      "hidden": false,
+      "locked": false,
+      "style": {},
+      "id": "arch_g2",
+      "children": [
+        {
+          "type": "rect",
+          "name": "页头徽标",
+          "x": 0,
+          "y": 0,
+          "w": 148,
+          "h": 28,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#fff1e8",
+            "borderRadius": "14px"
+          },
+          "id": "arch_3"
+        },
+        {
+          "type": "text",
+          "name": "标签文字-ARCHITECTURE",
+          "x": 0,
+          "y": 0,
+          "w": 148,
+          "h": 28,
+          "text": "ARCHITECTURE",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11px",
+            "fontWeight": "800",
+            "color": "#b45309",
+            "lineHeight": "28px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "1.6px"
+          },
+          "id": "arch_4"
+        },
+        {
+          "type": "text",
+          "name": "主标题",
+          "x": 0,
+          "y": 36,
+          "w": 900,
+          "h": 52,
+          "text": "h5pic 架构总览",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "38px",
+            "fontWeight": "800",
+            "color": "#1b1a18",
+            "lineHeight": "50px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "-0.5px"
+          },
+          "id": "arch_5"
+        },
+        {
+          "type": "text",
+          "name": "副标题",
+          "x": 0,
+          "y": 94,
+          "w": 1050,
+          "h": 24,
+          "text": "纯 DOM 元素画板 · 任意 CSS 样式 · AI 与 WebMCP 驱动的图片制作工具",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_6"
+        },
+        {
+          "type": "rect",
+          "name": "技术栈标签",
+          "x": 1086,
+          "y": 8,
+          "w": 230,
+          "h": 30,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "borderRadius": "15px"
+          },
+          "id": "arch_7"
+        },
+        {
+          "type": "text",
+          "name": "标签文字-Vanilla JS · No Build",
+          "x": 1086,
+          "y": 8,
+          "w": 230,
+          "h": 30,
+          "text": "Vanilla JS · No Build",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11px",
+            "fontWeight": "600",
+            "color": "#6f685e",
+            "lineHeight": "30px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_8"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "01 交互与编辑层",
+      "x": 60,
+      "y": 180,
+      "w": 1320,
+      "h": 205,
+      "rotation": 0,
+      "opacity": 1,
+      "hidden": false,
+      "locked": false,
+      "style": {},
+      "id": "arch_g3",
+      "children": [
+        {
+          "type": "rect",
+          "name": "容器-交互与编辑层",
+          "x": 0,
+          "y": 0,
+          "w": 1320,
+          "h": 205,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "rgba(255,255,255,0.84)",
+            "border": "1px solid #e9e2d6",
+            "borderRadius": "18px",
+            "boxShadow": "0 10px 30px rgba(60,50,30,0.05)"
+          },
+          "id": "arch_9"
+        },
+        {
+          "type": "rect",
+          "name": "层标签-交互与编辑层",
+          "x": 24,
+          "y": 18,
+          "w": 154,
+          "h": 26,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#fff1e8",
+            "borderRadius": "13px"
+          },
+          "id": "arch_10"
+        },
+        {
+          "type": "text",
+          "name": "标签文字-01 交互与编辑层",
+          "x": 24,
+          "y": 18,
+          "w": 154,
+          "h": 26,
+          "text": "01 交互与编辑层",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "700",
+            "color": "#b45309",
+            "lineHeight": "26px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_11"
+        },
+        {
+          "type": "text",
+          "name": "层说明-交互与编辑层",
+          "x": 192,
+          "y": 18,
+          "w": 1096,
+          "h": 26,
+          "text": "浏览器 DOM 实时编辑与预览",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "color": "#8a8378",
+            "lineHeight": "26px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_12"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-顶栏工具栏",
+          "x": 24,
+          "y": 64,
+          "w": 303,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_13"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-顶栏工具栏",
+          "x": 40,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #f08a4b 0%, #d9622e 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_14"
+        },
+        {
+          "type": "text",
+          "name": "图标-顶栏工具栏",
+          "x": 40,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "UI",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_15"
+        },
+        {
+          "type": "text",
+          "name": "标题-顶栏工具栏",
+          "x": 80,
+          "y": 83,
+          "w": 233,
+          "h": 24,
+          "text": "顶栏工具栏",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_16"
+        },
+        {
+          "type": "text",
+          "name": "说明-顶栏工具栏",
+          "x": 40,
+          "y": 124,
+          "w": 271,
+          "h": 52,
+          "text": "index.html · app.js\n新建 / 导入 HTML / 基础图形\n导出图片或 HTML",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_17"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-画布舞台",
+          "x": 347,
+          "y": 64,
+          "w": 303,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_18"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-画布舞台",
+          "x": 363,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #f08a4b 0%, #d9622e 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_19"
+        },
+        {
+          "type": "text",
+          "name": "图标-画布舞台",
+          "x": 363,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "CV",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_20"
+        },
+        {
+          "type": "text",
+          "name": "标题-画布舞台",
+          "x": 403,
+          "y": 83,
+          "w": 233,
+          "h": 24,
+          "text": "画布舞台",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_21"
+        },
+        {
+          "type": "text",
+          "name": "说明-画布舞台",
+          "x": 363,
+          "y": 124,
+          "w": 271,
+          "h": 52,
+          "text": "canvas.js · rulers.js\nzoom.js · shortcuts.js\n选择 · 拖拽 · 变换 · 标尺",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_22"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-属性与图层面板",
+          "x": 670,
+          "y": 64,
+          "w": 303,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_23"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-属性与图层面板",
+          "x": 686,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #f08a4b 0%, #d9622e 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_24"
+        },
+        {
+          "type": "text",
+          "name": "图标-属性与图层面板",
+          "x": 686,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "PN",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_25"
+        },
+        {
+          "type": "text",
+          "name": "标题-属性与图层面板",
+          "x": 726,
+          "y": 83,
+          "w": 233,
+          "h": 24,
+          "text": "属性与图层面板",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_26"
+        },
+        {
+          "type": "text",
+          "name": "说明-属性与图层面板",
+          "x": 686,
+          "y": 124,
+          "w": 271,
+          "h": 52,
+          "text": "panels.js\n几何属性 · 图层顺序 · 分组\n显隐 · 锁定 · 复制 · 删除",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_27"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-浅色主题样式",
+          "x": 993,
+          "y": 64,
+          "w": 303,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_28"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-浅色主题样式",
+          "x": 1009,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #f08a4b 0%, #d9622e 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_29"
+        },
+        {
+          "type": "text",
+          "name": "图标-浅色主题样式",
+          "x": 1009,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "CSS",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_30"
+        },
+        {
+          "type": "text",
+          "name": "标题-浅色主题样式",
+          "x": 1049,
+          "y": 83,
+          "w": 233,
+          "h": 24,
+          "text": "浅色主题样式",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_31"
+        },
+        {
+          "type": "text",
+          "name": "说明-浅色主题样式",
+          "x": 1009,
+          "y": 124,
+          "w": 271,
+          "h": 52,
+          "text": "base.css · layout.css\ncomponents.css\n统一视觉与交互反馈",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_32"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "数据流 01 ↔ 02",
+      "x": 300,
+      "y": 389,
+      "w": 874,
+      "h": 42,
+      "rotation": 0,
+      "opacity": 1,
+      "hidden": false,
+      "locked": false,
+      "style": {},
+      "id": "arch_g4",
+      "children": [
+        {
+          "type": "line",
+          "name": "连接线",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 42,
+          "line": {
+            "x1": 0,
+            "y1": 0,
+            "x2": 0,
+            "y2": 42,
+            "arrow": true
+          },
+          "style": {
+            "stroke": "#c3baab",
+            "strokeWidth": "2px"
+          },
+          "id": "arch_33"
+        },
+        {
+          "type": "text",
+          "name": "箭头说明-下行",
+          "x": 14,
+          "y": 10,
+          "w": 240,
+          "h": 18,
+          "text": "用户操作 · 命令",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11px",
+            "fontWeight": "400",
+            "color": "#8a8378",
+            "lineHeight": "18px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_34"
+        },
+        {
+          "type": "line",
+          "name": "连接线",
+          "x": 600,
+          "y": 0,
+          "w": 1,
+          "h": 42,
+          "line": {
+            "x1": 0,
+            "y1": 42,
+            "x2": 0,
+            "y2": 0,
+            "arrow": true
+          },
+          "style": {
+            "stroke": "#c3baab",
+            "strokeWidth": "2px"
+          },
+          "id": "arch_35"
+        },
+        {
+          "type": "text",
+          "name": "箭头说明-上行",
+          "x": 614,
+          "y": 10,
+          "w": 260,
+          "h": 18,
+          "text": "doc:change · 重渲染",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11px",
+            "fontWeight": "400",
+            "color": "#8a8378",
+            "lineHeight": "18px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_36"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "02 核心状态与渲染层",
+      "x": 60,
+      "y": 435,
+      "w": 1320,
+      "h": 205,
+      "rotation": 0,
+      "opacity": 1,
+      "hidden": false,
+      "locked": false,
+      "style": {},
+      "id": "arch_g5",
+      "children": [
+        {
+          "type": "rect",
+          "name": "容器-核心状态与渲染层",
+          "x": 0,
+          "y": 0,
+          "w": 1320,
+          "h": 205,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "rgba(255,255,255,0.84)",
+            "border": "1px solid #e9e2d6",
+            "borderRadius": "18px",
+            "boxShadow": "0 10px 30px rgba(60,50,30,0.05)"
+          },
+          "id": "arch_37"
+        },
+        {
+          "type": "rect",
+          "name": "层标签-核心状态与渲染层",
+          "x": 24,
+          "y": 18,
+          "w": 176,
+          "h": 26,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#eef4ff",
+            "borderRadius": "13px"
+          },
+          "id": "arch_38"
+        },
+        {
+          "type": "text",
+          "name": "标签文字-02 核心状态与渲染层",
+          "x": 24,
+          "y": 18,
+          "w": 176,
+          "h": 26,
+          "text": "02 核心状态与渲染层",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "700",
+            "color": "#2f5bb8",
+            "lineHeight": "26px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_39"
+        },
+        {
+          "type": "text",
+          "name": "层说明-核心状态与渲染层",
+          "x": 214,
+          "y": 18,
+          "w": 1074,
+          "h": 26,
+          "text": "单一数据源驱动 DOM 预览",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "color": "#8a8378",
+            "lineHeight": "26px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_40"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-state.js",
+          "x": 24,
+          "y": 64,
+          "w": 303,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_41"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-state.js",
+          "x": 40,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #5b8def 0%, #3b6fd4 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_42"
+        },
+        {
+          "type": "text",
+          "name": "图标-state.js",
+          "x": 40,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "ST",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_43"
+        },
+        {
+          "type": "text",
+          "name": "标题-state.js",
+          "x": 80,
+          "y": 83,
+          "w": 233,
+          "h": 24,
+          "text": "state.js",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_44"
+        },
+        {
+          "type": "text",
+          "name": "说明-state.js",
+          "x": 40,
+          "y": 124,
+          "w": 271,
+          "h": 52,
+          "text": "文档模型 · UI 状态\n单一数据源\n撤销 / 重做历史（80 步）",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_45"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-elements.js",
+          "x": 347,
+          "y": 64,
+          "w": 303,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_46"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-elements.js",
+          "x": 363,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #5b8def 0%, #3b6fd4 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_47"
+        },
+        {
+          "type": "text",
+          "name": "图标-elements.js",
+          "x": 363,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "EL",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_48"
+        },
+        {
+          "type": "text",
+          "name": "标题-elements.js",
+          "x": 403,
+          "y": 83,
+          "w": 233,
+          "h": 24,
+          "text": "elements.js",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_49"
+        },
+        {
+          "type": "text",
+          "name": "说明-elements.js",
+          "x": 363,
+          "y": 124,
+          "w": 271,
+          "h": 52,
+          "text": "元素 → DOM 渲染\nrect / ellipse / text / line\nimage / svg / html / js / group",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_50"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-runtime.js",
+          "x": 670,
+          "y": 64,
+          "w": 303,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_51"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-runtime.js",
+          "x": 686,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #5b8def 0%, #3b6fd4 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_52"
+        },
+        {
+          "type": "text",
+          "name": "图标-runtime.js",
+          "x": 686,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "WK",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_53"
+        },
+        {
+          "type": "text",
+          "name": "标题-runtime.js",
+          "x": 726,
+          "y": 83,
+          "w": 233,
+          "h": 24,
+          "text": "runtime.js",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_54"
+        },
+        {
+          "type": "text",
+          "name": "说明-runtime.js",
+          "x": 686,
+          "y": 124,
+          "w": 271,
+          "h": 52,
+          "text": "JS 元素 Worker 沙箱\nOffscreenCanvas 绘制\n超时 2.5s 强制终止隔离",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_55"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-utils.js",
+          "x": 993,
+          "y": 64,
+          "w": 303,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_56"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-utils.js",
+          "x": 1009,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #5b8def 0%, #3b6fd4 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_57"
+        },
+        {
+          "type": "text",
+          "name": "图标-utils.js",
+          "x": 1009,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "UT",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_58"
+        },
+        {
+          "type": "text",
+          "name": "标题-utils.js",
+          "x": 1049,
+          "y": 83,
+          "w": 233,
+          "h": 24,
+          "text": "utils.js",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_59"
+        },
+        {
+          "type": "text",
+          "name": "说明-utils.js",
+          "x": 1009,
+          "y": 124,
+          "w": 271,
+          "h": 52,
+          "text": "CSS 解析与工具函数\n颜色 · 数值校验 · 唯一 ID\nDOM / 文件辅助",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_60"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "数据流 02 ↔ 03 / 04",
+      "x": 210,
+      "y": 644,
+      "w": 894,
+      "h": 42,
+      "rotation": 0,
+      "opacity": 1,
+      "hidden": false,
+      "locked": false,
+      "style": {},
+      "id": "arch_g6",
+      "children": [
+        {
+          "type": "line",
+          "name": "连接线",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 42,
+          "line": {
+            "x1": 0,
+            "y1": 0,
+            "x2": 0,
+            "y2": 42,
+            "arrow": true
+          },
+          "style": {
+            "stroke": "#c3baab",
+            "strokeWidth": "2px"
+          },
+          "id": "arch_61"
+        },
+        {
+          "type": "text",
+          "name": "箭头说明-导出",
+          "x": 14,
+          "y": 10,
+          "w": 240,
+          "h": 18,
+          "text": "doc 快照 · 元素树",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11px",
+            "fontWeight": "400",
+            "color": "#8a8378",
+            "lineHeight": "18px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_62"
+        },
+        {
+          "type": "line",
+          "name": "连接线",
+          "x": 600,
+          "y": 0,
+          "w": 1,
+          "h": 42,
+          "line": {
+            "x1": 0,
+            "y1": 42,
+            "x2": 0,
+            "y2": 0,
+            "arrow": true
+          },
+          "style": {
+            "stroke": "#c3baab",
+            "strokeWidth": "2px"
+          },
+          "id": "arch_63"
+        },
+        {
+          "type": "text",
+          "name": "箭头说明-AI上行",
+          "x": 614,
+          "y": 10,
+          "w": 280,
+          "h": 18,
+          "text": "API / 命令 → 修改文档",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11px",
+            "fontWeight": "400",
+            "color": "#8a8378",
+            "lineHeight": "18px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_64"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "03 导出管线",
+      "x": 60,
+      "y": 690,
+      "w": 560,
+      "h": 215,
+      "rotation": 0,
+      "opacity": 1,
+      "hidden": false,
+      "locked": false,
+      "style": {},
+      "id": "arch_g7",
+      "children": [
+        {
+          "type": "rect",
+          "name": "容器-导出管线",
+          "x": 0,
+          "y": 0,
+          "w": 560,
+          "h": 215,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "rgba(255,255,255,0.84)",
+            "border": "1px solid #e9e2d6",
+            "borderRadius": "18px",
+            "boxShadow": "0 10px 30px rgba(60,50,30,0.05)"
+          },
+          "id": "arch_65"
+        },
+        {
+          "type": "rect",
+          "name": "层标签-导出管线",
+          "x": 24,
+          "y": 18,
+          "w": 120,
+          "h": 26,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#e9f7f0",
+            "borderRadius": "13px"
+          },
+          "id": "arch_66"
+        },
+        {
+          "type": "text",
+          "name": "标签文字-03 导出管线",
+          "x": 24,
+          "y": 18,
+          "w": 120,
+          "h": 26,
+          "text": "03 导出管线",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "700",
+            "color": "#237554",
+            "lineHeight": "26px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_67"
+        },
+        {
+          "type": "text",
+          "name": "层说明-导出管线",
+          "x": 158,
+          "y": 18,
+          "w": 370,
+          "h": 26,
+          "text": "所见即所得",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "color": "#8a8378",
+            "lineHeight": "26px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_68"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-exporter.js",
+          "x": 24,
+          "y": 64,
+          "w": 150,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_69"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-exporter.js",
+          "x": 40,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #46b389 0%, #2f8f6b 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_70"
+        },
+        {
+          "type": "text",
+          "name": "图标-exporter.js",
+          "x": 40,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "EX",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_71"
+        },
+        {
+          "type": "text",
+          "name": "标题-exporter.js",
+          "x": 80,
+          "y": 83,
+          "w": 80,
+          "h": 24,
+          "text": "exporter.js",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_72"
+        },
+        {
+          "type": "text",
+          "name": "说明-exporter.js",
+          "x": 40,
+          "y": 124,
+          "w": 118,
+          "h": 52,
+          "text": "导出入口\n图片 / HTML 文件",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_73"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-raster.js",
+          "x": 192,
+          "y": 64,
+          "w": 176,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_74"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-raster.js",
+          "x": 208,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #46b389 0%, #2f8f6b 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_75"
+        },
+        {
+          "type": "text",
+          "name": "图标-raster.js",
+          "x": 208,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "R2",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_76"
+        },
+        {
+          "type": "text",
+          "name": "标题-raster.js",
+          "x": 248,
+          "y": 83,
+          "w": 106,
+          "h": 24,
+          "text": "raster.js",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_77"
+        },
+        {
+          "type": "text",
+          "name": "说明-raster.js",
+          "x": 208,
+          "y": 124,
+          "w": 144,
+          "h": 52,
+          "text": "SnapDOM 主渲染\n自研 Canvas 光栅回退",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_78"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-snapdom.js",
+          "x": 386,
+          "y": 64,
+          "w": 150,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_79"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-snapdom.js",
+          "x": 402,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #46b389 0%, #2f8f6b 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_80"
+        },
+        {
+          "type": "text",
+          "name": "图标-snapdom.js",
+          "x": 402,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "SD",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_81"
+        },
+        {
+          "type": "text",
+          "name": "标题-snapdom.js",
+          "x": 442,
+          "y": 83,
+          "w": 80,
+          "h": 24,
+          "text": "snapdom.js",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_82"
+        },
+        {
+          "type": "text",
+          "name": "说明-snapdom.js",
+          "x": 402,
+          "y": 124,
+          "w": 118,
+          "h": 52,
+          "text": "本地渲染引擎\n完整还原现代 CSS",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_83"
+        },
+        {
+          "type": "line",
+          "name": "连接线",
+          "x": 176,
+          "y": 124,
+          "w": 14,
+          "h": 1,
+          "line": {
+            "x1": 0,
+            "y1": 0,
+            "x2": 14,
+            "y2": 0,
+            "arrow": true
+          },
+          "style": {
+            "stroke": "#c3baab",
+            "strokeWidth": "1.8px"
+          },
+          "id": "arch_84"
+        },
+        {
+          "type": "line",
+          "name": "连接线",
+          "x": 370,
+          "y": 124,
+          "w": 14,
+          "h": 1,
+          "line": {
+            "x1": 0,
+            "y1": 0,
+            "x2": 14,
+            "y2": 0,
+            "arrow": true
+          },
+          "style": {
+            "stroke": "#c3baab",
+            "strokeWidth": "1.8px"
+          },
+          "id": "arch_85"
+        },
+        {
+          "type": "text",
+          "name": "导出链路说明",
+          "x": 24,
+          "y": 190,
+          "w": 512,
+          "h": 18,
+          "text": "调用链：exporter.js → raster.js（SnapDOM）→ Canvas → 文件",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11px",
+            "fontWeight": "400",
+            "color": "#8a8378",
+            "lineHeight": "18px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_86"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "04 AI 接入层",
+      "x": 660,
+      "y": 690,
+      "w": 720,
+      "h": 215,
+      "rotation": 0,
+      "opacity": 1,
+      "hidden": false,
+      "locked": false,
+      "style": {},
+      "id": "arch_g8",
+      "children": [
+        {
+          "type": "rect",
+          "name": "容器-AI 接入层",
+          "x": 0,
+          "y": 0,
+          "w": 720,
+          "h": 215,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "rgba(255,255,255,0.84)",
+            "border": "1px solid #e9e2d6",
+            "borderRadius": "18px",
+            "boxShadow": "0 10px 30px rgba(60,50,30,0.05)"
+          },
+          "id": "arch_87"
+        },
+        {
+          "type": "rect",
+          "name": "层标签-AI 接入层",
+          "x": 24,
+          "y": 18,
+          "w": 136,
+          "h": 26,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#f2edff",
+            "borderRadius": "13px"
+          },
+          "id": "arch_88"
+        },
+        {
+          "type": "text",
+          "name": "标签文字-04 AI 接入层",
+          "x": 24,
+          "y": 18,
+          "w": 136,
+          "h": 26,
+          "text": "04 AI 接入层",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "700",
+            "color": "#6240ad",
+            "lineHeight": "26px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_89"
+        },
+        {
+          "type": "text",
+          "name": "层说明-AI 接入层",
+          "x": 174,
+          "y": 18,
+          "w": 514,
+          "h": 26,
+          "text": "界面无入口 · 能力全部开放给 Agent",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "color": "#8a8378",
+            "lineHeight": "26px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_90"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-ai-api.js",
+          "x": 24,
+          "y": 64,
+          "w": 230,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_91"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-ai-api.js",
+          "x": 40,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #9a78e0 0%, #7a52c7 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_92"
+        },
+        {
+          "type": "text",
+          "name": "图标-ai-api.js",
+          "x": 40,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "AI",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_93"
+        },
+        {
+          "type": "text",
+          "name": "标题-ai-api.js",
+          "x": 80,
+          "y": 83,
+          "w": 160,
+          "h": 24,
+          "text": "ai-api.js",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_94"
+        },
+        {
+          "type": "text",
+          "name": "说明-ai-api.js",
+          "x": 40,
+          "y": 124,
+          "w": 198,
+          "h": 52,
+          "text": "window.HtmlBoard 全量 API\n元素 · CSS · 分组 · 导入导出\nJS 沙箱 · 预设 · 视图控制",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_95"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-webmcp.js",
+          "x": 282,
+          "y": 64,
+          "w": 224,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_96"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-webmcp.js",
+          "x": 298,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #9a78e0 0%, #7a52c7 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_97"
+        },
+        {
+          "type": "text",
+          "name": "图标-webmcp.js",
+          "x": 298,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "MCP",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_98"
+        },
+        {
+          "type": "text",
+          "name": "标题-webmcp.js",
+          "x": 338,
+          "y": 83,
+          "w": 154,
+          "h": 24,
+          "text": "webmcp.js",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_99"
+        },
+        {
+          "type": "text",
+          "name": "说明-webmcp.js",
+          "x": 298,
+          "y": 124,
+          "w": 192,
+          "h": 52,
+          "text": "标准 WebMCP 工具\n11 个 htmlboard_* 自动注册\n兼容 toolManager / modelContext",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_100"
+        },
+        {
+          "type": "rect",
+          "name": "卡片-外部 AI Agent",
+          "x": 536,
+          "y": 64,
+          "w": 160,
+          "h": 120,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "#ffffff",
+            "border": "1px solid #ece5da",
+            "borderRadius": "12px",
+            "boxShadow": "0 2px 8px rgba(60,50,30,0.04)"
+          },
+          "id": "arch_101"
+        },
+        {
+          "type": "rect",
+          "name": "图标底-外部 AI Agent",
+          "x": 552,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "style": {
+            "boxSizing": "border-box",
+            "background": "linear-gradient(135deg, #9a78e0 0%, #7a52c7 100%)",
+            "borderRadius": "9px",
+            "boxShadow": "0 4px 10px rgba(60,50,30,0.12)"
+          },
+          "id": "arch_102"
+        },
+        {
+          "type": "text",
+          "name": "图标-外部 AI Agent",
+          "x": 552,
+          "y": 80,
+          "w": 32,
+          "h": 32,
+          "text": "AG",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "9px",
+            "fontWeight": "800",
+            "color": "#ffffff",
+            "lineHeight": "32px",
+            "textAlign": "center",
+            "whiteSpace": "pre-wrap",
+            "letterSpacing": "0.3px"
+          },
+          "id": "arch_103"
+        },
+        {
+          "type": "text",
+          "name": "标题-外部 AI Agent",
+          "x": 592,
+          "y": 83,
+          "w": 90,
+          "h": 24,
+          "text": "外部 AI Agent",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#1b1a18",
+            "lineHeight": "24px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_104"
+        },
+        {
+          "type": "text",
+          "name": "说明-外部 AI Agent",
+          "x": 552,
+          "y": 124,
+          "w": 128,
+          "h": 52,
+          "text": "WebMCP 客户端\n发现并调用工具\n驱动画板完成设计",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11.5px",
+            "fontWeight": "400",
+            "color": "#6f685e",
+            "lineHeight": "16px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_105"
+        },
+        {
+          "type": "line",
+          "name": "连接线",
+          "x": 508,
+          "y": 124,
+          "w": 26,
+          "h": 1,
+          "line": {
+            "x1": 26,
+            "y1": 0,
+            "x2": 0,
+            "y2": 0,
+            "arrow": true
+          },
+          "style": {
+            "stroke": "#c3baab",
+            "strokeWidth": "1.8px"
+          },
+          "id": "arch_106"
+        },
+        {
+          "type": "line",
+          "name": "连接线",
+          "x": 256,
+          "y": 124,
+          "w": 24,
+          "h": 1,
+          "line": {
+            "x1": 24,
+            "y1": 0,
+            "x2": 0,
+            "y2": 0,
+            "arrow": true
+          },
+          "style": {
+            "stroke": "#c3baab",
+            "strokeWidth": "1.8px"
+          },
+          "id": "arch_107"
+        },
+        {
+          "type": "text",
+          "name": "AI链路说明",
+          "x": 24,
+          "y": 190,
+          "w": 672,
+          "h": 18,
+          "text": "调用链：Agent → webmcp.js → ai-api.js → state.js / elements.js → 画布与导出",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11px",
+            "fontWeight": "400",
+            "color": "#8a8378",
+            "lineHeight": "18px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_108"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "页脚",
+      "x": 84,
+      "y": 922,
+      "w": 1272,
+      "h": 26,
+      "rotation": 0,
+      "opacity": 1,
+      "hidden": false,
+      "locked": false,
+      "style": {},
+      "id": "arch_g9",
+      "children": [
+        {
+          "type": "line",
+          "name": "页脚分隔线",
+          "x": 0,
+          "y": 0,
+          "w": 1272,
+          "h": 1,
+          "line": {
+            "x1": 0,
+            "y1": 0,
+            "x2": 1272,
+            "y2": 0,
+            "arrow": false
+          },
+          "style": {
+            "stroke": "#e4ddd1",
+            "strokeWidth": "1px"
+          },
+          "id": "arch_109"
+        },
+        {
+          "type": "text",
+          "name": "页脚左",
+          "x": 0,
+          "y": 8,
+          "w": 700,
+          "h": 18,
+          "text": "h5pic · 原生 JavaScript · 无构建依赖 · 所有元素均为可编辑 DOM",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11px",
+            "fontWeight": "400",
+            "color": "#9a9184",
+            "lineHeight": "18px",
+            "textAlign": "left",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_110"
+        },
+        {
+          "type": "text",
+          "name": "页脚右",
+          "x": 916,
+          "y": 8,
+          "w": 356,
+          "h": 18,
+          "text": "架构图 · 1440 × 960",
+          "style": {
+            "fontFamily": "'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,-apple-system,sans-serif",
+            "fontSize": "11px",
+            "fontWeight": "400",
+            "color": "#9a9184",
+            "lineHeight": "18px",
+            "textAlign": "right",
+            "whiteSpace": "pre-wrap"
+          },
+          "id": "arch_111"
+        }
+      ]
+    }
+  ]
+}
